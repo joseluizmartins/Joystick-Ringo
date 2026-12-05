@@ -1,0 +1,6 @@
+*.stl  binary
+*.3mf  binary
+*.pdf  binary
+*.png  binary
+*.pkl  binary
+*.svg  text

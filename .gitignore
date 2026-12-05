@@ -1,0 +1,15 @@
+# Sistema
+.DS_Store
+Thumbs.db
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Fatiadores e saídas temporárias
+*.gcode
+*.bgcode
+*.tmp
+# Arquivos de terceiros que não devem ser publicados
+*.rom
+*.bin
+*.BIN

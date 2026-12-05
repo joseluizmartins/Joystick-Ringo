@@ -1,0 +1,38 @@
+JOYSTICK PARA O RINGO R-470 — v2 (impressão sem suportes)
+JL Martins / RetroLABS — com Luiz Pacheco
+
+CONTEÚDO
+  STL/     peças prontas para fatiar, já na orientação de impressão
+  Renders/ montagem, vista explodida, base por dentro e etiquetas
+  Fonte/   ringo_joystick_v2.scad (OpenSCAD, paramétrico)
+
+PEÇAS (todas com a face plana na mesa, sem suporte)
+  ringo_joystick_v2_base.stl                 200 x 140 x 51 mm
+  ringo_joystick_v2_painel.stl               200 x 98 x 4,5 mm
+  ringo_joystick_v2_faixa.stl                200 x 42 x 5 mm
+  ringo_joystick_v2_etiqueta_retrolabs.stl   só "RetroLABS"
+  ringo_joystick_v2_etiqueta_completa.stl    "RetroLABS" + "JOYSTICK"
+  (imprima apenas uma das etiquetas)
+
+ANTES DE IMPRIMIR
+  Confira no .scad o parâmetro plate_holes (furação da placa da alavanca;
+  padrão 83 x 40 mm, referência Sanwa JLF). Comece pelo painel.
+
+FERRAGENS
+  7x parafuso M3 cabeça chata autoatarraxante, 10 a 12 mm (painel e faixa)
+  4x parafuso M4 cabeça chata + porca (placa da alavanca)
+  1x prensa-cabo PG7 (cabo de 3 a 6,5 mm)
+  4x pé de borracha adesivo
+  1x alavanca (Sanwa JLF ou similar) e 2x botão de 30 mm de rosca
+
+MONTAGEM
+  1. Fixe a alavanca e os botões no painel.
+  2. Solde a fiação e passe o cabo pelo prensa-cabo.
+  3. Aparafuse o painel na base.
+  4. Aparafuse a faixa.
+  5. Cole a etiqueta, cobrindo os parafusos.
+
+GERAR OUTRAS VERSÕES (OpenSCAD)
+  part = "base" | "painel" | "faixa" | "etiqueta" | "montagem" | "explodida"
+  label_style = "retrolabs" | "completa"
+  label_svg = "arquivo.svg"  (para usar a arte do logo em vez do texto)
