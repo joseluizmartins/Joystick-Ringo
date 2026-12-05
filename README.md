@@ -6,13 +6,15 @@ Joystick para o microcomputador brasileiro **Ringo R-470** (Ritas, 1983), ligado
 **Versão atual:** v1.8
 **Repositório:** https://github.com/joseluizmartins/Joystick-Ringo
 
+![Joystick RetroLABS v1.8 montado, vista de frente](hardware/renders/render_v1.8_frente.png)
+
+![Joystick RetroLABS v1.8 montado, vista de trás com os botões e a saída do cabo](hardware/renders/render_v1.8_traseira.png)
+
+*Render da v1.8 montada. Casco e fundo vêm dos STLs deste repositório; alavanca, botões e cabo são representações genéricas. Script: `hardware/fonte/render_montagem_v18.scad`.*
+
 ![Logotipo RetroLABS em baixo relevo no topo do casco (v1.8)](hardware/renders/logo_baixo_relevo_topo.png)
 
 *Topo do casco na v1.8, com o logotipo RetroLABS em baixo relevo.*
-
-![Joystick montado](hardware/renders/montado_frente.png)
-
-*Render de montagem da v1.4, ainda com o badge encaixado (substituído pelo baixo relevo na v1.7).*
 
 ![Furo do cabo de 7 mm dividido entre casco e fundo](hardware/renders/corte_furo_cabo_7mm.png)
 
